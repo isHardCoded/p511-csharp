@@ -10,57 +10,20 @@ namespace p511
     {
         static void Main(string[] args)
         {
-            //// while
+            string[] names = { "Bob", "John", "Tom", "Tim", "Sam", "Jim" };
 
-            //int count = 6;
-            //while(count < 5)
-            //{
-            //    Console.WriteLine(++count);
-            //}
+            Console.WriteLine($"Длина массива: {names.Length}");
+            Console.WriteLine($"Размерность массива: {names.Rank}");
+            Console.WriteLine($"{names.LongLength}");
 
-            //// do while
-            //do
-            //{
-            //    Console.WriteLine($"Результат работы do while {++count}");
-            //} while (count < 5);
+            // CopyTo()
+            // Clone()
+            // SetValue()
+            // GetValue()
 
-            //// for
-            //for (int i = 2; i <= 20; i++)
-            //{
-            //    Console.WriteLine(i);
-            //}
-
-            // foreach
-            
-            // 1. Вывести в консоль только четные числа от 2 до 20
-            for (int i = 2; i <= 20; i++)
+            for (int i = 0; i < names.Length; i++)
             {
-                if (i % 2 == 0)
-                {
-                    Console.WriteLine(i);
-                }
-            }
-
-            // 2. Вывести в консоль сумму чисел от 1 до 10
-            int sum = 0;
-            for (int i = 1; i <= 10; i++)
-            {
-                sum += i;
-            }
-            Console.WriteLine(sum);
-
-            Console.Write("Введите сумму вклада: ");
-            decimal depositAmount = Convert.ToDecimal(Console.ReadLine());
-
-            Console.Write("Введите количество месяцев: ");
-            int months = Convert.ToInt32(Console.ReadLine());
-
-            decimal percent = 0.07m;
-
-            for (int i = 1; i <= months; i++)
-            {
-                depositAmount += depositAmount * percent;
-                Console.WriteLine(depositAmount);
+                Console.WriteLine($"{i + 1}. {names[i]}");
             }
         }
     }
