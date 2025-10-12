@@ -10,21 +10,19 @@ namespace p511
     {
         static void Main(string[] args)
         {
-            string[] names = { "Bob", "John", "Tom", "Tim", "Sam", "Jim" };
+            int[] numbers = { 1, 2, 3, -5 };
 
-            Console.WriteLine($"Длина массива: {names.Length}");
-            Console.WriteLine($"Размерность массива: {names.Rank}");
-            Console.WriteLine($"{names.LongLength}");
+            int min = numbers.Min();
+            int max = numbers.Max();
+            int sum = numbers.Sum();
+            int countNumbers = numbers.Count();
+            double avg = numbers.Average();
 
-            // CopyTo()
-            // Clone()
-            // SetValue()
-            // GetValue()
-
-            for (int i = 0; i < names.Length; i++)
-            {
-                Console.WriteLine($"{i + 1}. {names[i]}");
-            }
+            Console.WriteLine($"Min: {min}");
+            Console.WriteLine($"Max: {max}");
+            Console.WriteLine($"Sum: {sum}");
+            Console.WriteLine($"Average: {avg}");
+            Console.WriteLine($"Count: {countNumbers}");
         }
     }
 
