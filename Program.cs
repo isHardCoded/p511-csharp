@@ -58,6 +58,27 @@ namespace p511
             return true;
         }
 
+        static int CountPrime(int[] array)
+        {
+            int count = 0;
+            for (int i = 0; i < array.Length; i++)
+            {
+                if (array[i] <= 1) continue;
+                if (array[i] == 2) count++;
+                if (array[i] % 2 == 0) continue;
+
+                if (array[i] % i == 0)
+                {
+                    continue;
+                }
+                
+                count++;
+            }          
+            return count;
+        }
+
+        // [1, 2, 3, 4, 5, 6] => 3
+
         static bool IsPositive(int number)
         {
             return number > 0;
@@ -110,13 +131,6 @@ namespace p511
 
         static void Main(string[] args)
         {
-            int[] array = { 1, 2, 3, 4, 5, 6 };
-            int[] reversedArray = ReverseArray(array);
-
-            foreach (int element in reversedArray)
-            {
-                Console.WriteLine(element);
-            }
 
             Console.ReadKey();
         }
