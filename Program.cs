@@ -129,8 +129,34 @@ namespace p511
             return array;
         }
 
+        static int[] SortArray(int[] array, bool flag = false)
+        {
+            for (int i = 0; i < array.Length - 1; i++)
+            {
+                for (int j = 0; j < array.Length - 1 - i; j++)
+                {
+                    bool condition = flag == true ? (array[j] < array[j + 1]) : (array[j] > array[j + 1]);
+
+                    if (condition)
+                    {
+                        int temp = array[j];
+                        array[j] = array[j + 1];
+                        array[j + 1] = temp;
+                    }               
+                }
+            }
+            return array;
+        }
+
         static void Main(string[] args)
         {
+            int[] array = { 5, 1, 4, 2, 8 };
+            int[] sortedArray = SortArray(array, true);
+
+            foreach(int element in sortedArray)
+            {
+                Console.Write(element);
+            }
 
             Console.ReadKey();
         }
