@@ -6,27 +6,33 @@ using System.Threading.Tasks;
 
 namespace p511
 {
+    class Human
+    {
+        public string name;
+        public int age;
+    }
+
     internal class Program
     {
         static void Main(string[] args)
         {
-            // Имя: John
-            // Фамилия: Doe
-            // Возраст: 25
-            // Зарплата: 25.500
-            // Пол: М
+            Human human = new Human();
+            human.name = "John";
+            human.age = 25;
 
-            string name = "John";
-            string lastName = "Doe";
-            int age = 25;
-            double salary = 25.500;
-            char gender = 'A';
+            Console.WriteLine(human.name);
+            Console.WriteLine(human.age);
 
-            Console.WriteLine($"Имя: {name}");
-            Console.WriteLine($"Фамилия: {lastName}");
-            Console.WriteLine($"Возраст: {age}");
-            Console.WriteLine($"Зарплата: {salary}");
-            Console.WriteLine($"Пол: {gender}");
+            Human human2 = new Human();
+            human2.name = "Tom";
+            human2.age = 28;
+
+            Console.WriteLine(human2.name);
+            Console.WriteLine(human2.age);
+
+            // Создать класс Car
+            // Создать атрибуты: model, brand, year
+            // Создать 5 объектов на основе класса Car
         }
     }
 
